@@ -13,7 +13,10 @@ class Gamcli < Formula
       sha256 "24c18ba3937ef5d351b67d50df033e80c0c38a9fde6357cd793a17ccf789bf72"
 
       def install
-        bin.install "gamcli_macos_x86_64" => "gamcli"
+        # The private-release download strategy stages the asset under a hashed name, unexecutable.
+        binary = buildpath.children.find(&:file?)
+        binary.chmod 0755
+        bin.install binary => "gamcli"
         generate_completions_from_executable(bin/"gamcli", "completion")
       end
     end
@@ -22,7 +25,10 @@ class Gamcli < Formula
       sha256 "fe8377b7941dcda4fe6252e2ee47bbeb4a41c9cca6119c5059929d40cb62ddfb"
 
       def install
-        bin.install "gamcli_macos_aarch64" => "gamcli"
+        # The private-release download strategy stages the asset under a hashed name, unexecutable.
+        binary = buildpath.children.find(&:file?)
+        binary.chmod 0755
+        bin.install binary => "gamcli"
         generate_completions_from_executable(bin/"gamcli", "completion")
       end
     end
@@ -34,7 +40,10 @@ class Gamcli < Formula
       sha256 "ea677eb817517f271d746ce63761a520a37041f380a6de6f586a9a80a4498fdd"
 
       def install
-        bin.install "gamcli_alpine_x86_64" => "gamcli"
+        # The private-release download strategy stages the asset under a hashed name, unexecutable.
+        binary = buildpath.children.find(&:file?)
+        binary.chmod 0755
+        bin.install binary => "gamcli"
         generate_completions_from_executable(bin/"gamcli", "completion")
       end
     end
@@ -43,7 +52,10 @@ class Gamcli < Formula
       sha256 "e3b1fc13b9035d47eb6238ca74bf429fe9d774d312330daaf888043a2bb58899"
 
       def install
-        bin.install "gamcli_alpine_aarch64" => "gamcli"
+        # The private-release download strategy stages the asset under a hashed name, unexecutable.
+        binary = buildpath.children.find(&:file?)
+        binary.chmod 0755
+        bin.install binary => "gamcli"
         generate_completions_from_executable(bin/"gamcli", "completion")
       end
     end
