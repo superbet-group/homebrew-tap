@@ -9,3 +9,4 @@ riskctl.rb @superbet-group/risk
 observability-cli.rb @superbet-group/observability
 orca.rb @antemarsic
 periphery.rb @iorecicSA
+gamcli.rb @dmuharemagic
