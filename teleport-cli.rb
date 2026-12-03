@@ -57,8 +57,7 @@ class TeleportCli < Formula
     end
   end
 
-  conflicts_with formula: "teleport",
-                 because: "both install teleport binaries"
+  conflicts_with "teleport", because: "both install teleport binaries"
 
   def install
     # conflicts_with cask: does not abort installation — check manually
