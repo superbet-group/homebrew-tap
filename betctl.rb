@@ -6,12 +6,12 @@ require_relative "custom_download_strategy"
 class Betctl < Formula
   desc ""
   homepage ""
-  version "2.344.0"
+  version "2.345.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/superbet-group/betting.cli/releases/download/v2.344.0/betctl_2.344.0_macos_x86_64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "2d32b0a06c6475a47ab19a1fec4792ed4801e19dcca629168ce385695eaee71e"
+      url "https://github.com/superbet-group/betting.cli/releases/download/v2.345.0/betctl_2.345.0_macos_x86_64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "cfe057792fe0355f88c579ecdffba48c5603bd85716ea0790ad93c67c812c1b3"
 
       define_method(:install) do
         bin.install "betctl"
@@ -20,8 +20,8 @@ class Betctl < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/superbet-group/betting.cli/releases/download/v2.344.0/betctl_2.344.0_macos_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "655c3dbc387a80574bbb6d5bfd2f72715840a375559fd06032dde8c3589864a3"
+      url "https://github.com/superbet-group/betting.cli/releases/download/v2.345.0/betctl_2.345.0_macos_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "d878d6b64da54744e91091edd9d536cce14cb199bbe46d0b86e6b9046d3ef33e"
 
       define_method(:install) do
         bin.install "betctl"
@@ -33,8 +33,8 @@ class Betctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/superbet-group/betting.cli/releases/download/v2.344.0/betctl_2.344.0_linux_x86_64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "65de94f77d8de36950ff7387d6a895ea4814d6cf98af72de0071e0601f98e75f"
+      url "https://github.com/superbet-group/betting.cli/releases/download/v2.345.0/betctl_2.345.0_linux_x86_64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "4586fc45473de6b793538fd4e2cfc5410f3b1af5509b69f47ed6e3361c49dd3f"
       define_method(:install) do
         bin.install "betctl"
         prefix.install "betctl-p10k.zsh"
@@ -42,8 +42,8 @@ class Betctl < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/superbet-group/betting.cli/releases/download/v2.344.0/betctl_2.344.0_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "96c8fe9fa4b4a625cc0e228c103cc96d1ef154f3c8fe825c63b254cd547dd665"
+      url "https://github.com/superbet-group/betting.cli/releases/download/v2.345.0/betctl_2.345.0_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "06bba701352229f229587ce2c01b80083bffee67324c53baefc7d7e9195439c6"
       define_method(:install) do
         bin.install "betctl"
         prefix.install "betctl-p10k.zsh"
