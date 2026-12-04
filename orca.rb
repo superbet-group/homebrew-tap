@@ -6,21 +6,21 @@ require_relative "custom_download_strategy"
 class Orca < Formula
   desc "Orca - Offer platform CLI tool"
   homepage "https://github.com/superbet-group/offer.orca"
-  version "1.440.0"
+  version "1.441.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/superbet-group/offer.orca/releases/download/v1.440.0/orca_1.440.0_darwin_amd64.zip", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "e9190cdc8d0e93a3268f9c36f37035e200bcaf8f085e8099bcd8886c09530c19"
+      url "https://github.com/superbet-group/offer.orca/releases/download/v1.441.0/orca_1.441.0_darwin_amd64.zip", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "0549ef0e1e7c8ec8c03ba0f47840b6c4850a730bfc6027366ea7ff601ab06aa6"
 
       define_method(:install) do
         bin.install "orca"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/superbet-group/offer.orca/releases/download/v1.440.0/orca_1.440.0_darwin_arm64.zip", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "3e1592e6f12a21ed77be31a4c34c4e927c71b45c7976878c7dd1598ab1be1013"
+      url "https://github.com/superbet-group/offer.orca/releases/download/v1.441.0/orca_1.441.0_darwin_arm64.zip", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "3f3e876442c7f0accd1c1c28e233ec0c38c796337346a0a25989f01b7bea57ca"
 
       define_method(:install) do
         bin.install "orca"
@@ -30,15 +30,15 @@ class Orca < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/superbet-group/offer.orca/releases/download/v1.440.0/orca_1.440.0_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "e4ce541fe3c81cad144b5e3def67bfe2a54de240c0667eabb0d6476eab24f557"
+      url "https://github.com/superbet-group/offer.orca/releases/download/v1.441.0/orca_1.441.0_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "70f0d20b057775ac0dfc511ff726bca5a0c939d4f77d484df72cf1ccf7c40d7c"
       define_method(:install) do
         bin.install "orca"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/superbet-group/offer.orca/releases/download/v1.440.0/orca_1.440.0_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "56982e50c15dd598686ffe0896cda1244f91a66bcad488e1cffcec78cdf3e229"
+      url "https://github.com/superbet-group/offer.orca/releases/download/v1.441.0/orca_1.441.0_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "69e482ad9f90e87c03c4d7b56ea2bf79f13fe753356d3ce1e9ad1e300def6187"
       define_method(:install) do
         bin.install "orca"
       end
