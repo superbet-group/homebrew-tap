@@ -5,11 +5,11 @@ require_relative "custom_download_strategy"
 class Lola < Formula
   desc "Local infra starting and provisioning CLI."
   homepage "https://github.com/superbet-group/engprod.lola"
-  version "0.0.49"
+  version "0.0.55"
   on_macos do
     on_intel do
-      url "https://github.com/superbet-group/engprod.lola/releases/download/v0.0.49/lola-macos-amd64.bundle.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "2abe009707a2e06f74db00e8d438e0a60460ebb5887f6611285341d4774c9b3e"
+      url "https://github.com/superbet-group/engprod.lola/releases/download/v0.0.55/lola-macos-amd64.bundle.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "d3e3a4ea43f87d7c6c6d2fbe0fef6eb683d48615401eb250d37bac2ba363f9f1"
       def install
         bin.install "lola/_internal/"
         bin.install "lola/lola"
@@ -17,8 +17,8 @@ class Lola < Formula
       end
     end
     on_arm do
-      url "https://github.com/superbet-group/engprod.lola/releases/download/v0.0.49/lola-macos-arm64.bundle.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "7bbe4d62955dc0b46b9421d374eb9fbd380feed1a56e797357439ff3107e42ab"
+      url "https://github.com/superbet-group/engprod.lola/releases/download/v0.0.55/lola-macos-arm64.bundle.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "910b02bc97167e02b45a3676d2048826253aa2dc94f21443aec6df250262b16b"
       def install
         bin.install "lola/_internal/"
         bin.install "lola/lola"
@@ -28,8 +28,8 @@ class Lola < Formula
   end
   on_linux do
     on_intel do
-      url "https://github.com/superbet-group/engprod.lola/releases/download/v0.0.49/lola-ubuntu-amd64.bundle.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "b2d4dd260604112d57cc27906d0cf3b34360f00eaaf3cfc4d4e293195d9fe8d5"
+      url "https://github.com/superbet-group/engprod.lola/releases/download/v0.0.55/lola-ubuntu-amd64.bundle.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "9b1efc650ba01899a1ccfe972470804c4abe12fc748ffab603a212a0f72605a2"
       def install
         bin.install "lola/_internal/"
         bin.install "lola/lola"
@@ -37,8 +37,8 @@ class Lola < Formula
       end
     end
     on_arm do
-      url "https://github.com/superbet-group/engprod.lola/releases/download/v0.0.49/lola-alpine-arm64.bundle.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "0b895794a60c0014819182517cccf5278fc62225fcedef3f9ad457aae729e905"
+      url "https://github.com/superbet-group/engprod.lola/releases/download/v0.0.55/lola-alpine-arm64.bundle.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "a4106f565e88eaa536552cad3c416ba5509c7281182d6e94a80ab0ff7bf3cb5d"
       def install
         bin.install "lola/_internal/"
         bin.install "lola/lola"
