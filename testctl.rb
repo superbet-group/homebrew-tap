@@ -6,12 +6,12 @@ require_relative "custom_download_strategy"
 class Testctl < Formula
   desc ""
   homepage ""
-  version "1.237.0"
+  version "1.237.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/superbet-group/betting.test.xpres/releases/download/v1.237.0/testctl_1.237.0_macos_x86_64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "c620564889986f07d6132405eb0b4aa46230dfcd1e55818b171618de43360776"
+      url "https://github.com/superbet-group/betting.test.xpres/releases/download/v1.237.1/testctl_1.237.1_macos_x86_64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "cb0121930b028757e5a47683d50d04e2608d00c0b687783eb11c91289b712773"
 
       define_method(:install) do
         bin.install "testctl"
@@ -20,8 +20,8 @@ class Testctl < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/superbet-group/betting.test.xpres/releases/download/v1.237.0/testctl_1.237.0_macos_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "ebb7ac72a159d0910f0eb4626f4b162cee15f6a55818b26a6f6e05c7bc03a000"
+      url "https://github.com/superbet-group/betting.test.xpres/releases/download/v1.237.1/testctl_1.237.1_macos_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "aaaae6bd8c13c6c43f855c6d62f09f4c70ff3957b5ce98a21fd7dee5619acd91"
 
       define_method(:install) do
         bin.install "testctl"
@@ -33,8 +33,8 @@ class Testctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/superbet-group/betting.test.xpres/releases/download/v1.237.0/testctl_1.237.0_linux_x86_64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "69546b3fc436cd4be6c5c486cc6886f04aea87fff8f9307926659bcd7d63102d"
+      url "https://github.com/superbet-group/betting.test.xpres/releases/download/v1.237.1/testctl_1.237.1_linux_x86_64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "0785dce583065a1b98f322cd6df5e96049d791f37d7c608fc99db233177a86dc"
       define_method(:install) do
         bin.install "testctl"
         prefix.install "testctl-p10k.zsh"
@@ -42,8 +42,8 @@ class Testctl < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/superbet-group/betting.test.xpres/releases/download/v1.237.0/testctl_1.237.0_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "d52cf4da4b1d5fd340041ac86e80c9eb8d7df2e5c2b97cd539f02f53c5b2764c"
+      url "https://github.com/superbet-group/betting.test.xpres/releases/download/v1.237.1/testctl_1.237.1_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "f9bb451a6d691ce05080ab2d6d587935d0dfd7ef09c14b47a842dfb639cd78f8"
       define_method(:install) do
         bin.install "testctl"
         prefix.install "testctl-p10k.zsh"
